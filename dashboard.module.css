@@ -1,0 +1,74 @@
+.dashboard {
+	box-sizing: border-box;
+	height: 100%;
+	overflow: auto;
+	padding: 16px;
+	font-size: 14px;
+	line-height: 1.5;
+}
+.bar,
+.cards {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px;
+	margin-bottom: 16px;
+}
+.quiet {
+	opacity: 0.7;
+}
+.card {
+	flex: 1 1 110px;
+	max-width: 220px;
+	padding: 10px 16px;
+	border: 1px solid rgba(128, 128, 128, 0.3);
+	border-radius: 8px;
+	text-align: center;
+}
+.card b {
+	display: block;
+	font-size: 26px;
+	line-height: 1.2;
+}
+.scroll {
+	overflow-x: auto;
+	margin-bottom: 24px;
+}
+.scroll table {
+	width: 100%;
+	max-width: 900px;
+	border-collapse: collapse;
+}
+.scroll caption {
+	text-align: left;
+	font-weight: 600;
+	padding: 4px 8px;
+}
+.scroll th,
+.scroll td {
+	text-align: left;
+	padding: 6px 8px;
+	border-bottom: 1px solid rgba(128, 128, 128, 0.2);
+	vertical-align: top;
+}
+.scroll thead th {
+	font-weight: 400;
+	font-size: 12.5px;
+	opacity: 0.7;
+}
+.current {
+	color: #3fb950;
+}
+.outdated {
+	color: #d29922;
+	font-weight: 600;
+}
+.missing,
+.unknown,
+.problem {
+	color: #f85149;
+	overflow-wrap: anywhere;
+}
+.untracked {
+	opacity: 0.7;
+}
