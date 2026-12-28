@@ -51,6 +51,10 @@ The owner of the Pi writes `~/.config/pi-roam-plugins/deploy-status.json` on the
 }
 ```
 
+> **Tip: ask your agent.** You don't have to write this by hand. In a session on that machine, say for example:
+> *"Set up the Deploy Status plugin for my servers web-1 and web-2. Read its README first, look at which images run there, and show me the file before you write it."*
+> The agent can also explain each setting. Read the file before you rely on it.
+
 - `ssh`: a host in the `~/.ssh/config` of the user Pi runs as, without a password prompt; left out for Pi's own machine.
 - `docker`: Docker's address on the server where it isn't the usual one, as of rootless Docker:
   `"unix:///run/user/1000/docker.sock"`.
